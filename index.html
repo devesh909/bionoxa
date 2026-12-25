@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bionoxa Pharmaceuticals | Quality Healthcare & Medicines</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <!-- Branded Opening Splash Animation -->
+  <div id="page-loader">
+    <div class="loader-content">
+      <img src="logo.jpeg" alt="Bionoxa Pharmaceuticals" class="loader-logo" />
+      <h2 class="loader-title">BIONOXA<sup class="tm-circle">TM</sup></h2>
+      <p class="loader-sub">PHARMACEUTICALS</p>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand">
+        <img src="logo.jpeg" alt="Bionoxa Pharmaceuticals Logo" class="company-logo" />
+        <div class="brand-text">
+          <h1>BIONOXA<sup class="tm-circle">TM</sup></h1>
+          <span>PHARMACEUTICALS</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#medicines">Our Medicines</a>
+        <a href="#contact" class="nav-btn">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section (Uses bg.jpg from style.css) -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <span class="tagline">Trusted Healthcare Innovation</span>
+      <h2>Advancing Health &amp; Wellness with Precision Formulations</h2>
+      <p>
+        Bionoxa Pharmaceuticals is dedicated to delivering safe, effective, and affordable 
+        medicines manufactured under strict WHO-GMP quality standards.
+      </p>
+      <div class="hero-actions">
+        <a href="#medicines" class="btn primary">Explore Medicines</a>
+        <a href="#leadership" class="btn outline">Meet Our Leadership</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Bionoxa Pharmaceuticals</h2>
+        <p>Committed to clinical excellence, ethical practices, and patient well-being.</p>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <h3>WHO-GMP Certified</h3>
+          <p>Every formulation undergoes rigorous multi-stage quality control and purity testing.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Wide Therapeutic Range</h3>
+          <p>Covering critical care injections, general medicine, orthopedics, and daily nutraceuticals.</p>
+        </div>
+        <div class="highlight-card">
+          <h3>Pan-India Distribution</h3>
+          <p>Reliable supply network supporting doctors, hospitals, pharmacies, and healthcare partners.</p>
+        </div>
+      </div>
+
+      <!-- Animated Company Counters -->
+      <div class="stats-bar">
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span><span>+</span>
+          <p>Years of Healthcare Trust</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="50">0</span><span>+</span>
+          <p>Quality Formulations</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="100">0</span><span>%</span>
+          <p>WHO-GMP Quality Check</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Personalities Section -->
+  <section id="leadership" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Leadership &amp; Personalities</h2>
+        <p>Guided by vision, integrity, and pharmaceutical expertise.</p>
+      </div>
+
+      <div class="leaders-grid">
+        <!-- Founder Profile Card -->
+        <div class="leader-card featured-leader">
+          <div class="leader-avatar">
+            <img src="vijay-kumar.jpeg" alt="Dr. Vijay Kumar - Founder, Bionoxa Pharmaceuticals" />
+          </div>
+          <div class="leader-info">
+            <span class="role-badge">Founder</span>
+            <h3>Dr. Vijay Kumar</h3>
+            <p class="qual">Pharmaceutical Leader &amp; Healthcare Entrepreneur</p>
+            <p class="bio">
+              "At Bionoxa Pharmaceuticals, our mission is simple: every patient deserves 
+              medicines they can trust completely. We combine scientific integrity with 
+              compassionate healthcare."
+            </p>
+          </div>
+        </div>
+
+        <!-- Co-Director Profile Card -->
+        <div class="leader-card">
+          <div class="leader-avatar">
+            <img src="namita.jpeg" alt="Ms. Namita Verma - Director, Bionoxa Pharmaceuticals" />
+          </div>
+          <div class="leader-info">
+            <span class="role-badge">Director – Operations &amp; Quality</span>
+            <h3>Ms. Namita Verma</h3>
+            <p class="qual">Qualification - M.A., B.Ed.</p>
+            <p class="bio">
+              Overseeing formulation standards, regulatory compliance, and nationwide 
+              medical distribution to ensure timely availability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Medicines Showcase Section -->
+  <section id="medicines" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Featured Medicines</h2>
+        <p>Formulated for safety, bioavailability, and reliable therapeutic outcomes.</p>
+      </div>
+
+      <!-- Live Search Bar -->
+      <div class="search-wrapper">
+        <input
+          type="text"
+          id="med-search"
+          placeholder="Search medicine by name or salt (e.g., Pantoprazole, Calcium, Ceflazone)..."
+        />
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-category="all">All Products</button>
+        <button class="filter-btn" data-category="injections">Injections</button>
+        <button class="filter-btn" data-category="tablets">Tablets &amp; Capsules</button>
+        <button class="filter-btn" data-category="syrups">Syrups &amp; Suspensions</button>
+        <button class="filter-btn" data-category="nutra">Nutraceuticals</button>
+      </div>
+
+      <!-- Medicine Cards Grid -->
+      <div class="medicine-grid" id="medicine-list">
+        
+        <!-- 1st Medicine: CEFLAZONE - S -->
+        <div class="med-card" data-category="injections">
+          <div class="med-img-box">
+            <img src="ceflazone-s.jpeg" alt="CEFLAZONE - S" />
+          </div>
+          <span class="med-type">Injection</span>
+          <h3>CEFLAZONE - S</h3>
+          <p class="composition">Ceftriaxone 1000 mg + Sulbactam 500 mg</p>
+          <p class="indication">Broad-spectrum antibacterial formulation for severe respiratory, urinary, and systemic infections.</p>
+          <div class="med-footer">
+            <span>Pack: 1.5g Vial + WFI</span>
+            <button class="enquire-med-btn" data-med="CEFLAZONE - S">Enquire</button>
+          </div>
+        </div>
+
+        <!-- 2nd Medicine: DCALMAX -->
+        <div class="med-card" data-category="tablets">
+          <div class="med-img-box">
+            <img src="dcalmax.jpeg" alt="DCALMAX" />
+          </div>
+          <span class="med-type">Softgel Capsule</span>
+          <h3>DCALMAX</h3>
+          <p class="composition">Calcium Carbonate + Calcitriol + Vitamin K2-7 / Zinc</p>
+          <p class="indication">Supports bone density, calcium absorption, and overall skeletal strength.</p>
+          <div class="med-footer">
+            <span>Pack: 10 x 10 Caps</span>
+            <button class="enquire-med-btn" data-med="DCALMAX">Enquire</button>
+          </div>
+        </div>
+
+        <!-- 3rd Medicine: PANTOXA - 40 -->
+        <div class="med-card" data-category="injections">
+          <div class="med-img-box">
+            <img src="pantoxa-40.jpeg" alt="PANTOXA - 40" />
+          </div>
+          <span class="med-type">Injection</span>
+          <h3>PANTOXA - 40</h3>
+          <p class="composition">Pantoprazole Gastro-Resistant Injection 40 mg</p>
+          <p class="indication">Effective relief from acidity, acid reflux (GERD), heartburn, and peptic ulcers.</p>
+          <div class="med-footer">
+            <span>Pack: 40 mg Vial</span>
+            <button class="enquire-med-btn" data-med="PANTOXA - 40">Enquire</button>
+          </div>
+        </div>
+
+        <!-- 4th Medicine: PIKZAR 4.5 -->
+        <div class="med-card" data-category="injections">
+          <div class="med-img-box">
+            <img src="pikzar.jpeg" alt="PIKZAR 4.5" />
+          </div>
+          <span class="med-type">Injection</span>
+          <h3>PIKZAR 4.5</h3>
+          <p class="composition">Piperacillin &amp; Tazobactam</p>
+          <p class="indication">Treats moderate to severe bacterial infections (such as pneumonia, urinary tract, abdominal, and skin infections).</p>
+          <div class="med-footer">
+            <span>Pack: 4.5g Vial</span>
+            <button class="enquire-med-btn" data-med="PIKZAR 4.5">Enquire</button>
+          </div>
+        </div>
+
+        <!-- 5th Medicine: OSTEOSHOT C2 -->
+        <div class="med-card" data-category="nutra">
+          <div class="med-img-box">
+            <img src="osteoshot.jpeg" alt="OSTEOSHOT C2" />
+          </div>
+          <span class="med-type">Nutraceutical</span>
+          <h3>OSTEOSHOT C2</h3>
+          <p class="composition">Sodium Hyaluronate &amp; Boswellia Serrata</p>
+          <p class="indication">Supports healthy joints and helps reduce joint pain and inflammation in individuals with arthritis.</p>
+          <div class="med-footer">
+            <span>Pack: 10 x 10 Caps</span>
+            <button class="enquire-med-btn" data-med="OSTEOSHOT C2">Enquire</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PCD Franchise & Product Catalog Section -->
+  <section class="section">
+    <div class="container">
+      <div class="franchise-box">
+        <div class="franchise-text">
+          <span class="role-badge">Business Opportunity</span>
+          <h2>PCD Pharma Franchise &amp; Distribution</h2>
+          <p>
+            Join hands with <strong>Bionoxa Pharmaceuticals</strong> for monopoly distribution rights, 
+            promotional support, and high-margin WHO-GMP certified formulations across India.
+          </p>
+        </div>
+        <div class="franchise-actions">
+          <button onclick="window.print()" class="btn outline-dark">📄 Print / Save Catalog</button>
+          <a
+            href="https://wa.me."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn primary"
+          >
+            Become a Distributor
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Business Inquiry Section -->
+  <section id="contact" class="section bg-light">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>Connect With Us</h2>
+        <p>For product catalogs, distribution partnerships, or medical inquiries, reach out to our team.</p>
+        <ul class="contact-details">
+          <li><strong>Company:</strong> Bionoxa Pharmaceuticals</li>
+          <li><strong>Founder:</strong> Dr. Vijay Kumar</li>
+          <li><strong>Head Office:</strong> Krishna Nagar [ Street No. 20]</li>
+          <li><strong>Phone / WhatsApp:</strong> <a href="tel:+919045178193">+91 90451 78193</a></li>
+          <li><strong>Email:</strong>bionoxapharmaceutical@gmail.com</li>
+        </ul>
+      </div>
+
+      <form id="inquiry-form" class="contact-form">
+        <h3>Send an Inquiry via WhatsApp</h3>
+        <input type="text" id="sender-name" placeholder="Your Name / Doctor / Pharmacy Name" required />
+        <input type="tel" id="sender-phone" placeholder="Your Phone Number" required />
+        <input type="text" id="subject-med" placeholder="Medicine Name or Inquiry Subject" />
+        <textarea id="sender-msg" rows="4" placeholder="Write your message here..." required></textarea>
+        <button type="submit" class="btn primary full">Send Inquiry on WhatsApp</button>
+        <p id="form-feedback" class="feedback-msg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="logo.jpeg" alt="Bionoxa Logo" class="footer-logo" />
+        <span>&copy; 2026 Bionoxa Pharmaceuticals. All Rights Reserved.</span>
+      </div>
+      <p class="disclaimer">Disclaimer: All medicines listed are to be used strictly under the supervision of a registered medical practitioner.</p>
+    </div>
+  </footer>
+
+  <!-- Product Photo Zoom Modal -->
+  <div id="img-modal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modal-img" alt="Medicine Preview" />
+    <div id="modal-caption"></div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Connect -->
+  <a
+    href="https://wa.me."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    title="Chat on WhatsApp"
+  >
+    💬 WhatsApp Us
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
